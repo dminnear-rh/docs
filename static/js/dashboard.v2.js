@@ -330,6 +330,12 @@ function stringForKey(key) {
   if (key == 'ragllm') {
     return 'RAG-LLM'
   }
+  if (key == 'rag-quickstart') {
+    return 'RAG Quickstart'
+  }
+  if (key == 'maas-quickstart') {
+    return 'MaaS Quickstart'
+  }
   if (key == 'travelops') {
     return 'TravelOps'
   }
